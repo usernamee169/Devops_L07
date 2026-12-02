@@ -1,0 +1,14 @@
+
+name: Github Actions devops course
+on: push
+jobs:
+  Devops-course-first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "I run my first github actions"
+      - name: show uptime
+        run: uptime
+      - name: Where am I?
+        run: pwd
+      - name: Who am i?
+        run: whoami
